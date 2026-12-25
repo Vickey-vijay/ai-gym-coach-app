@@ -1,0 +1,47 @@
+# Secrets: never commit keys
+.env
+.env.*
+*.env.test
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Logs and test output
+*.log
+setup.log
+app.log
+test-output/
+test-results/
+playwright-report/
+htmlcov/
+.pytest_cache/
+
+# Local setup marker written by setup.bat
+.setup-ok
+finalsem/project/data/
+*.sqlite3
+
+# Large files: models, datasets, browser profiles. Document how to download them instead.
+*.gguf
+*.safetensors
+*.onnx
+*.bin
+models/
+.model-profile*/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
+.idea/
+
+
